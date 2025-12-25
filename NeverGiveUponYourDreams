@@ -1,0 +1,196 @@
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Never Give Up On Your Dreams | James Perry Vinson Jr.</title>
+  <meta name="description" content="An inspiring memoir by James Perry Vinson Jr. about perseverance, trauma, resilience, and honoring a mother's final words: Never Give Up On Your Dreams." />
+  <style>
+    :root {
+      --gold: #f5c26b;
+      --dark: #0f0f0f;
+      --warm: #d88a1f;
+      --light: #ffffff;
+    }* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: 'Georgia', serif;
+  background: linear-gradient(180deg, #1a1a1a, #000);
+  color: var(--light);
+}
+
+header {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #ffb347, #ffcc33);
+  color: #111;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 2rem;
+}
+
+header .hero {
+  max-width: 900px;
+}
+
+header h1 {
+  font-size: 3rem;
+  margin-bottom: 0.5rem;
+  letter-spacing: 1px;
+}
+
+header h2 {
+  font-weight: normal;
+  font-style: italic;
+  margin-bottom: 2rem;
+}
+
+.cta {
+  display: inline-block;
+  padding: 1rem 2.5rem;
+  background: #111;
+  color: var(--gold);
+  text-decoration: none;
+  font-size: 1.1rem;
+  border-radius: 40px;
+  transition: all 0.3s ease;
+}
+
+.cta:hover {
+  background: #000;
+  transform: scale(1.05);
+}
+
+section {
+  padding: 5rem 2rem;
+  max-width: 1100px;
+  margin: auto;
+}
+
+section h3 {
+  color: var(--gold);
+  font-size: 2.2rem;
+  margin-bottom: 1.5rem;
+  text-align: center;
+}
+
+.about {
+  line-height: 1.7;
+  font-size: 1.1rem;
+  text-align: center;
+}
+
+.themes {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+  margin-top: 3rem;
+}
+
+.theme-box {
+  background: #141414;
+  padding: 2rem;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+  text-align: center;
+}
+
+.theme-box h4 {
+  color: var(--warm);
+  margin-bottom: 1rem;
+}
+
+.author {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 2rem;
+  align-items: center;
+}
+
+.author div {
+  line-height: 1.7;
+}
+
+.buy {
+  background: linear-gradient(135deg, #ffb347, #ffcc33);
+  color: #111;
+  text-align: center;
+  border-radius: 24px;
+  padding: 4rem 2rem;
+}
+
+.buy h3 {
+  color: #111;
+}
+
+.buy p {
+  font-size: 1.2rem;
+  margin-bottom: 2rem;
+}
+
+footer {
+  text-align: center;
+  padding: 2rem;
+  font-size: 0.9rem;
+  color: #aaa;
+}
+
+@media (max-width: 768px) {
+  header h1 { font-size: 2.3rem; }
+  .author { grid-template-columns: 1fr; }
+}
+
+  </style>
+</head>
+<body><header>
+  <div class="hero">
+    <h1>Never Give Up On Your Dreams</h1>
+    <h2>My Mother’s Last Words to Me</h2>
+    <p><strong>By James Perry Vinson Jr.</strong></p>
+    <br />
+    <a class="cta" href="#buy">Buy the Book</a>
+  </div>
+</header><section>
+  <h3>The Story</h3>
+  <p class="about">
+    This powerful memoir chronicles a life shaped by perseverance in the face of poverty, trauma, loss, and systemic barriers. From youthful ambition and military service to deeply personal struggles kept silent for decades, this book is a testament to resilience—and a promise kept to a mother whose final words became a lifelong compass.
+  </p>
+</section><section>
+  <h3>Core Themes</h3>
+  <div class="themes">
+    <div class="theme-box">
+      <h4>Perseverance</h4>
+      <p>What it means to keep going when everything tells you to stop.</p>
+    </div>
+    <div class="theme-box">
+      <h4>Truth & Healing</h4>
+      <p>Breaking decades of silence and reclaiming personal power.</p>
+    </div>
+    <div class="theme-box">
+      <h4>Legacy</h4>
+      <p>Honoring parents, sacrifice, and the dreams passed down.</p>
+    </div>
+  </div>
+</section><section>
+  <h3>About the Author</h3>
+  <div class="author">
+    <div>
+      <strong>James Perry Vinson Jr.</strong>
+    </div>
+    <div>
+      <p>
+        James is an entrepreneur, veteran, and storyteller whose life experience fuels his mission to inspire others not to give up—no matter how delayed, hidden, or difficult their journey has been. This book is both a reckoning and an offering to anyone still standing.
+      </p>
+    </div>
+  </div>
+</section><section id="buy" class="buy">
+  <h3>Get Your Copy</h3>
+  <p>Available now in digital and print formats.</p>
+  <a class="cta" href="#">Buy on Amazon</a>
+</section><footer>
+  © <span id="year"></span> James Perry Vinson Jr. All rights reserved.
+</footer><script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script></body>
+</html>
